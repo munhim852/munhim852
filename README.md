@@ -18,7 +18,7 @@ A multilingual sake recommendation application built for Aka-Oni Japanese Cuisin
 - Managed requirements, application workflows, functional testing, and issue tracking.
 - Deployed through Cloudflare Pages.
 
-[View Live Demo](https://akaoni-sake-match.pages.dev/match?route=guide)
+[View Live Demo](https://akaoni-sake-match.pages.dev/)
 
 ## Technical Skills
 
